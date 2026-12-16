@@ -18,3 +18,12 @@ Kaggle-Competitions/
 │   └── 📄 README.md              # Descripción específica de la competición y enfoque usado
 │
 └── 📄 README.md                  # Visión general del portafolio
+```
+
+---
+
+## Competiciones
+
+| Competición | Descripción |
+|---|---|
+| [Enveda CASMI 2026 - Molecule ID From Mass Spectra](Enveda%20CASMI%202026%20-%20Molecule%20ID%20From%20Mass%20Spectra/) | Predicción de estructuras SMILES desde espectros LC-MS/MS mediante recuperación espectral, fingerprints moleculares y generación de candidatos. |
