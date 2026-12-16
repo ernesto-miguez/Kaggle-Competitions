@@ -112,7 +112,3 @@ Enveda CASMI 2026 - Molecule ID From Mass Spectra/
 > In this competition, you’ll build machine learning models that predict 2D chemical structures (a SMILES string) from LC-MS/MS spectra. Your goal is to generate accurate SMILES representations for both known and novel molecules.
 >
 > Your solution could help researchers discover new medicines and identify disease biomarkers.
-
-## Licencia
-
-Consulta las reglas y condiciones de uso de Kaggle y de los datasets asociados antes de reutilizar los datos o publicar derivados.
